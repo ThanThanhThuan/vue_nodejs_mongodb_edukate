@@ -78,11 +78,13 @@ edukate-app/
         Modularized the original monolithic HTML into reusable Vue components (NavBar, Footer, TeamSection, etc.).
 
 🔌 API Endpoints
+
 Method	Endpoint	Description
 GET	/api/seed	Seeds the database with dummy course data.
 GET	/api/courses	Fetches all courses. Supports ?keyword= query param.
 GET	/api/courses/:id	Fetches a single course by ID.
 POST	/api/signup	Registers a new student. Expects JSON { name, email, courseId }.
+
 🏃‍♂️ How to Run
 
     Start Database: Ensure MongoDB is running locally or provide a connection string.
